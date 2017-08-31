@@ -1,5 +1,3 @@
-# To Do
-
 The most of the GDO data server functionality is already implemented. However, there are few features which must be done yet. Here is a list of these things.  
 
 *   GRecordset::GetRows - it looks like GeoMedia never calls this method. If needed, the implementation should be simple.
