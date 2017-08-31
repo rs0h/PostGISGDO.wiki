@@ -6,8 +6,8 @@ GeoMedia PostGIS data server is a GDO (Geographic Database Object) component tha
 
 The PostGIS GDO documentation consists of the following pages
 
-*   [Working with PostGIS GDO]() - a guide of how to install and work with PostGIS GDO
-*   [Compiling PostGIS GDO]() - how to compile the project
-*   [Technical Details]() - some more details about metadata, coordinate systems and geometries
-*   [ToDo]() - a list of known issues or things to implement
-*   [PostGIS GDO FAQs]() - frequently asked questions
+*   [Working with PostGIS GDO](wiki/Compiling-PostGIS-GDO) - a guide of how to install and work with PostGIS GDO
+*   [Compiling PostGIS GDO](wiki/Compiling-PostGIS-GDO) - how to compile the project
+*   [Technical Details](wiki/Technical-Details) - some more details about metadata, coordinate systems and geometries
+*   [ToDo](wiki/ToDo) - a list of known issues or things to implement
+*   [PostGIS GDO FAQs](wiki/PostGIS-GDO-FAQs) - frequently asked questions
