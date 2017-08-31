@@ -1,6 +1,3 @@
-
-# Compiling PostGIS GDO
-
 PostGIS GDO is written in C++ and makefile for MinGW is provided. PostGIS directly links libpq, the PostgreSQL front end library. If you want to compile PostGIS GDO by another compiler, you might need to update or re-create the makefile to suit to your particular compiler.  
 
 ## Compilation tools
